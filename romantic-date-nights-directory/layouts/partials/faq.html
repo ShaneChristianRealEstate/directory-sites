@@ -1,0 +1,11 @@
+{{ if .Params.faq }}
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  {{ range .Params.faq }}
+  <div class="faq-item">
+    <h3>{{ .question }}</h3>
+    <p>{{ .answer }}</p>
+  </div>
+  {{ end }}
+</section>
+{{ end }}

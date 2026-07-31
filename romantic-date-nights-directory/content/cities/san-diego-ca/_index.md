@@ -4,6 +4,53 @@ cityImage: https://upload.wikimedia.org/wikipedia/commons/e/ea/La_Jolla_Shores_v
 date: '2026-06-05'
 description: Discover the most romantic restaurants, hotels and couples activities
   in San Diego. Perfect for date nights, anniversaries and getaways.
+faq:
+- answer: San Diego's famously mild climate means romance is possible year-round,
+    but late September through November is a local secret worth knowing — the summer
+    crowds thin out, the marine layer that blankets the coast in June and July finally
+    clears, and you're left with warm, golden days perfect for sunset walks along
+    Coronado Beach or La Jolla Cove. Spring also shines for couples, especially if
+    you time a visit around the wildflower blooms in Anza-Borrego Desert State Park,
+    just a couple of hours east of the city.
+  question: What is the best time of year to plan a romantic getaway to San Diego?
+- answer: Little Italy is hard to beat for a classic romantic evening — the neighborhood's
+    tree-lined streets, candlelit Italian restaurants, and weekend farmers market
+    create an effortlessly intimate atmosphere right on the edge of the waterfront.
+    For something more dramatic, La Jolla Village offers clifftop ocean views, upscale
+    dining along Prospect Street, and the dreamy backdrop of the cove lit up at golden
+    hour.
+  question: Which San Diego neighborhood is most romantic for a date night?
+- answer: A mid-range romantic weekend — think a boutique hotel in the Gaslamp Quarter
+    or Hillcrest, dinner at a nicer restaurant like Lionfish or Juniper & Ivy, and
+    a sunset harbor cruise — typically runs couples somewhere between $400 and $900
+    for two nights depending on the season and how far in advance you book. If you
+    want to splurge, properties like the Hotel Del Coronado or Estancia La Jolla push
+    the ceiling higher, but San Diego also rewards budget-savvy couples with genuinely
+    stunning free experiences like Balboa Park, beach bonfires at Mission Bay, and
+    free Sunday concerts in the park.
+  question: How much should we budget for a romantic weekend in San Diego?
+- answer: Watching the sun set from a kayak in the sea caves of La Jolla is one of
+    those experiences that feels almost impossibly cinematic — guided tours launch
+    right from the beach and weave through glowing sea caves while sea lions and leopard
+    sharks drift beneath you. For something on land, a private tasting at a small
+    family winery in Ramona Valley, San Diego's own wine country less than an hour
+    inland, makes for a deeply personal anniversary story that most visitors never
+    find.
+  question: What is a unique anniversary experience we can only do in San Diego?
+- answer: Coronado is absolutely worth it — the combination of the historic Hotel
+    Del Coronado, wide powdery beaches, and a small-town main street along Orange
+    Avenue creates a getaway feeling even though you're minutes from downtown San
+    Diego. The most romantic way to arrive is by the Coronado Ferry from the Broadway
+    Pier, a short scenic ride across the bay that sets the tone for the whole trip
+    far better than driving across the bridge.
+  question: Is Coronado Island worth it for a romantic trip, and how do we get there?
+- answer: Absolutely — Balboa Park alone could fill a romantic day with its world-class
+    gardens, the ornate architecture of the California Building, intimate museum visits,
+    and free outdoor concerts on select evenings. The North Park and South Park neighborhoods
+    have quietly become some of the city's best date destinations, with craft cocktail
+    bars, independent wine shops, and a walkable, neighborhoody energy that feels
+    far more local and personal than the tourist-heavy waterfront.
+  question: Are there romantic date ideas in San Diego that don't involve the beach?
 layout: list-romance
 niche: romantic date nights
 title: Best Romantic Restaurants, Hotels & Date Night Ideas in San Diego, CA
@@ -51,16 +98,3 @@ The iconic **Bahia Resort Hotel** on Mission Bay brings retro-chic charm and gor
 **2. Lean into the neighborhoods.** San Diego's distinct barrios each carry a different romantic mood. The Gaslamp Quarter buzzes with energy and nightlife energy; La Jolla offers cliffside elegance; Mission Bay is serene and scenic. Match the vibe to your mood.
 
 **3. Don't skip the drive up the coast.** A spontaneous evening drive along Cabrillo National Monument or up toward Torrey Pines adds a breathtaking, low-cost dimension to any date night in San Diego.
-
----
-
-## Frequently Asked Questions
-
-**What is the best time of year for a romantic trip to San Diego?**
-Late September through November hits the sweet spot — summer crowds have thinned, temperatures remain warm, and hotel rates soften slightly. That said, San Diego's mild climate makes it a genuinely year-round romantic destination.
-
-**Any budget-friendly date tips for San Diego?**
-Sunset at Sunset Cliffs Natural Park is completely free and utterly stunning. Pair it with happy hour bites in the Gaslamp Quarter and you have a memorable evening for well under $60.
-
-**What are the best anniversary ideas in San Diego?**
-Book a private spa treatment at Paradise Point Resort & Spa, followed by dinner at Born and Raised, and end the night with a moonlit walk along Mission Bay. It's the kind of evening that becomes a tradition.

@@ -1,11 +1,15 @@
 {{ define "schema" }}
+{{ $graph := slice (dict "@type" "TouristDestination" "name" .Title "description" .Params.description) }}
+{{ if .Params.faq }}
+  {{ $entities := slice }}
+  {{ range .Params.faq }}
+    {{ $entities = $entities | append (dict "@type" "Question" "name" .question "acceptedAnswer" (dict "@type" "Answer" "text" .answer)) }}
+  {{ end }}
+  {{ $graph = $graph | append (dict "@type" "FAQPage" "mainEntity" $entities) }}
+{{ end }}
+{{ $schemaData := dict "@context" "https://schema.org" "@graph" $graph }}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TouristDestination",
-  "name": "{{ .Title }}",
-  "description": "{{ .Params.description }}"
-}
+{{ $schemaData | jsonify | safeJS }}
 </script>
 {{ end }}
 
@@ -98,6 +102,8 @@
   </section>
   {{ end }}
 {{ end }}
+
+{{ partial "faq.html" . }}
 
 <!-- Related guides -->
 {{ $city := .Params.city }}
