@@ -211,12 +211,32 @@ main.container { padding-top: 2rem; padding-bottom: 3rem; }
   color: var(--muted);
 }
 
+/* ---- Romance venue categories ---- */
+.venue-category { margin-top: 2.5rem; }
+.venue-category h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
 /* ---- Ad container ---- */
 .ad-container { margin: 1.5rem 0; }
 
 /* ---- Related sections ---- */
 .related-guides, .related-articles, .recent-guides { margin-top: 2.5rem; }
 .related-guides h2, .related-articles h2, .recent-guides h2 { margin-bottom: 0.75rem; font-size: 1.3rem; }
+
+/* ---- FAQ section ---- */
+.faq-section { margin-top: 2.5rem; }
+.faq-section h2 { margin-bottom: 1rem; font-size: 1.5rem; }
+.faq-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.faq-item:last-child { border-bottom: none; }
+.faq-item h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.faq-item p { color: var(--muted); margin: 0; }
 
 /* ---- Footer ---- */
 .site-footer {
