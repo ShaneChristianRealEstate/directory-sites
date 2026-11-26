@@ -1,37 +1,40 @@
 ---
-description: Find the top-rated water damage restoration providers in your city.
+description: Find water damage restoration companies in your city, with ratings and contact details from Google Maps.
 title: Best Water Damage Restoration Near You — Local Directory
 type: home
 ---
 
-Water damage doesn't wait for a convenient time to strike. Whether a burst pipe floods your basement overnight or a storm sends water rushing through your living room, the hours immediately after the damage occurs are critical. Our directory connects homeowners and property managers across the US — from **Houston, TX** and **Dallas, TX** to **Denver, CO**, **Austin, TX**, and **Phoenix, AZ** — with trusted, vetted water damage restoration professionals who are ready to respond fast. Every listing includes services like flood damage repair, water extraction services, mold remediation, sewage cleanup, and more, so you can find exactly the help you need without wasting precious time searching.
+Water damage does not wait for a convenient time. A burst pipe can flood a basement overnight. A storm can push water into a living room. The first hours matter, because water spreads and mold can start within a day or two.
+
+This directory lists water damage restoration companies in **Houston, TX**, **Dallas, TX**, **Denver, CO**, **Austin, TX**, **Phoenix, AZ**, and many other US cities. Each listing shows the phone number, address, website, star rating, and review count. This helps you compare local options quickly.
 
 ---
 
-## Why Use Our Directory?
+## How This Directory Works
 
-Finding a reliable restoration company during a stressful emergency shouldn't add to your frustration. Here's why thousands of property owners turn to us first:
-
-- **Pre-screened, reputable professionals.** Every company listed in our directory has been reviewed for licensing, insurance, and customer feedback. You're not rolling the dice — you're choosing from a curated pool of proven local experts who specialize in everything from minor water extraction services to large-scale sewage cleanup and structural drying.
-
-- **City-specific local knowledge.** A flood damage repair company that understands Houston's humidity challenges is very different from one experienced with Denver's freeze-thaw burst pipe repair issues. Our directory is organized by city so you get contractors who truly know your local environment, building codes, and weather patterns.
-
-- **Transparent information, no pressure.** Each listing gives you the details you need — services offered, service areas, contact information, and customer reviews — so you can make a confident, informed decision before you ever pick up the phone.
+- **Where the listings come from.** We collect business details from public Google Maps listings. We show the rating and review count that Google shows. We sort listings in each city by rating and number of reviews.
+- **What we do not do.** We do not inspect these companies. We do not check licenses or insurance. A listing here is not an endorsement.
+- **What you should check.** Before you hire, ask the company for its license number (where your state requires one) and proof of insurance. Ask for a written estimate. Read recent reviews on more than one site.
+- **City-specific guides.** Each city page has local notes and a short FAQ. Our guides explain common causes of water damage, what to do first, and what to expect during restoration.
 
 ---
 
-## How It Works
+## How to Use It
 
-Getting help is simple:
-
-1. **Choose your city** from our directory — Houston, Austin, Dallas, Denver, Phoenix, or one of our many other covered locations.
-2. **Browse local listings** filtered by the specific service you need, whether that's mold remediation, emergency water extraction, or sewage cleanup.
-3. **Contact a pro directly** using the information on their listing page and get a response — often within the hour.
-
-No middlemen, no lead-selling, no spam. Just straightforward connections between you and qualified restoration specialists.
+1. **Choose your city** from the list below.
+2. **Review the listings.** Compare ratings, review counts, and services.
+3. **Call the company directly.** We do not take a fee or pass your details to anyone. Contact the company yourself.
 
 ---
 
-## Ready to Find Help Near You?
+## While You Wait for Help
 
-Water damage gets worse with every hour it goes untreated. Browse our directory now, find a trusted water damage restoration professional in your city, and take the first step toward getting your home or business back to normal.
+If water is entering your home, do these steps when it is safe:
+
+1. Stop the source of water if you can. For a burst pipe, turn off the main water valve.
+2. If water is near outlets or appliances, turn off power at the breaker. Do not enter standing water if you are not sure the power is off.
+3. Take photos and video of the damage for your insurance claim.
+4. Move valuables and furniture out of the wet area.
+5. Call your insurer and a restoration company.
+
+Browse the cities below to find companies near you.
