@@ -31,7 +31,7 @@ Beyond immediate water extraction and drying, providers like Certified Restorati
 
 ## Why Choose Them
 
-With a 4.9-star rating from over 214 verified reviewers, Certified Restoration has clearly built a track record of customer satisfaction in the San Diego community. High ratings in this niche — where clients are often dealing with stressful, time-sensitive emergencies — reflect consistent reliability, professionalism, and quality of work. Their location on Poplar St keeps them well-positioned to serve much of the greater San Diego area. If you're dealing with water damage and need a trusted local team, Certified Restoration is worth a call.
+With a 4.9-star rating from over 214 reviewers, Certified Restoration has clearly built a track record of customer satisfaction in the San Diego community. High ratings in this niche — where clients are often dealing with stressful, time-sensitive emergencies — reflect consistent reliability, professionalism, and quality of work. Their location on Poplar St keeps them well-positioned to serve much of the greater San Diego area. If you're dealing with water damage and need a trusted local team, Certified Restoration is worth a call.
 
 ---
 

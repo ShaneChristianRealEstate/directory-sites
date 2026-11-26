@@ -32,7 +32,7 @@ Water damage restoration encompasses far more than simply drying out a space. Ex
 
 ## Why Choose Them
 
-With a near-perfect 4.9-star rating backed by over 265 verified reviews, Redefined Restoration stands out as one of the more trusted water damage specialists in the Chicago area. Their Bucktown location offers convenient access to many Chicago neighborhoods, and businesses in this category typically provide 24/7 emergency availability — critical when water damage strikes unexpectedly. Their strong customer feedback suggests consistent professionalism, clear communication, and results that hold up over time. For Chicago homeowners or property managers dealing with water damage, this is a provider well worth contacting for an assessment.
+With a near-perfect 4.9-star rating backed by over 265 reviews, Redefined Restoration stands out as one of the more trusted water damage specialists in the Chicago area. Their Bucktown location offers convenient access to many Chicago neighborhoods, and businesses in this category typically provide 24/7 emergency availability — critical when water damage strikes unexpectedly. Their strong customer feedback suggests consistent professionalism, clear communication, and results that hold up over time. For Chicago homeowners or property managers dealing with water damage, this is a provider well worth contacting for an assessment.
 
 ---
 

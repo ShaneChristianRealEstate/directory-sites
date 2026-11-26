@@ -31,7 +31,7 @@ Beyond emergency water extraction, restoration companies like The Homestar Group
 
 ## Why Choose The Homestar Group
 
-With a 4.9-star rating built on over 1,170 verified reviews, The Homestar Group has clearly earned the trust of Atlanta-area residents facing some of the most stressful situations a homeowner can encounter. Their location in Conyers positions them well to serve both suburban and metro Atlanta properties quickly. If you're dealing with water damage and need a team that combines technical expertise with reliable customer service, The Homestar Group is a well-regarded option worth contacting first.
+With a 4.9-star rating built on over 1,170 reviews, The Homestar Group has clearly earned the trust of Atlanta-area residents facing some of the most stressful situations a homeowner can encounter. Their location in Conyers positions them well to serve both suburban and metro Atlanta properties quickly. If you're dealing with water damage and need a team that combines technical expertise with reliable customer service, The Homestar Group is a well-regarded option worth contacting first.
 
 ---
 

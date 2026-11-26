@@ -10,11 +10,6 @@
   },
   {{ if .Params.phone }}"telephone": "{{ .Params.phone }}",{{ end }}
   {{ if .Params.website }}"url": "{{ .Params.website }}",{{ end }}
-  {{ if .Params.rating }}"aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "{{ .Params.rating }}",
-    "reviewCount": "{{ .Params.reviews }}"
-  },{{ end }}
   "areaServed": "{{ .Params.city }}"
 }
 </script>

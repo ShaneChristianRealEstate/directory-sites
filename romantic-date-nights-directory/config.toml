@@ -1,6 +1,8 @@
 baseURL = "https://romanticspotsnearme.com"
 locale = "en-US"
 title = "Romantic Spots Near Me — Date Night Ideas & Getaways"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 
 [params]
   niche = "romantic date nights"

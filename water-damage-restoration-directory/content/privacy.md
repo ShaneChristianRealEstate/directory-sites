@@ -15,6 +15,6 @@ By using this site, you agree to our use of cookies in accordance with this poli
 **Third-party links:** This site may contain links to third-party websites. We have no control over,
 and assume no responsibility for, the content or privacy practices of those sites.
 
-**Contact:** For privacy-related inquiries, use the contact form on our [Contact page](/contact/).
+**Contact:** For privacy-related inquiries, email us at hello@waterdamagerepairsnearme.com or see our [Contact page](/contact/).
 
 *Last updated: June 02, 2026*

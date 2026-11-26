@@ -1,6 +1,8 @@
 baseURL = "https://waterdamagerepairsnearme.com"
 locale = "en-US"
 title = "Best Water Damage Restoration — Local Directory"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 
 [params]
   niche = "water damage restoration"

@@ -92,7 +92,7 @@ Water damage doesn't wait for business hours. A reputable provider should offer 
 ### 3. Transparent Estimates and Insurance Assistance
 Trustworthy companies provide clear, written estimates before work begins. Many top Seattle providers also have experience working directly with insurance adjusters, which can significantly simplify your claims process and reduce out-of-pocket stress.
 
-### 4. Local Experience and Verified Reviews
+### 4. Local Experience and Reviews
 A company that knows Seattle's neighborhoods, building styles, and common water damage causes — from Pacific Northwest storm flooding to aging plumbing in older homes — brings practical, location-specific expertise. Check Google reviews and the Better Business Bureau for consistent, verified feedback from real customers.
 
 ---

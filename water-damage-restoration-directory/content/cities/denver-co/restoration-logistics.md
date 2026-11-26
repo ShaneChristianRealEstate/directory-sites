@@ -31,7 +31,7 @@ Water damage restoration is a time-sensitive specialty that goes well beyond sim
 
 ## Why Choose Restoration Logistics?
 
-With a 4.9-star rating from over 203 verified reviewers, Restoration Logistics stands out as one of Denver's most trusted options for water damage recovery. Their location at 5360 Washington St, Unit D puts them well-positioned to serve neighborhoods across the Denver metro quickly — an important factor when every hour counts in a water emergency. If you're looking for a restoration company that combines technical know-how with a structured, client-focused process, Restoration Logistics is well worth a call.
+With a 4.9-star rating from over 203 reviewers, Restoration Logistics stands out as one of Denver's most trusted options for water damage recovery. Their location at 5360 Washington St, Unit D puts them well-positioned to serve neighborhoods across the Denver metro quickly — an important factor when every hour counts in a water emergency. If you're looking for a restoration company that combines technical know-how with a structured, client-focused process, Restoration Logistics is well worth a call.
 
 ---
 

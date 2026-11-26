@@ -1,5 +1,5 @@
 {{ define "schema" }}
-{{ $graph := slice (dict "@type" "LocalBusiness" "name" .Title "areaServed" .Params.city) }}
+{{ $graph := slice (dict "@type" "CollectionPage" "name" .Title) }}
 {{ if .Params.faq }}
   {{ $entities := slice }}
   {{ range .Params.faq }}

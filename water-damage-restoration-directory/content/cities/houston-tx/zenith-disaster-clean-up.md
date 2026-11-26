@@ -31,7 +31,7 @@ As a full-service disaster clean up provider, Zenith likely handles everything f
 
 ## Why Choose Zenith Disaster Clean Up?
 
-For Houston residents dealing with water damage, response time and reliability matter enormously. Zenith Disaster Clean Up's near-perfect 4.9-star rating — earned across nearly 400 verified reviews — suggests a consistent track record of customer satisfaction. Located on N Shepherd Dr in the 77091 area, they are well-positioned to serve both north Houston neighborhoods and the broader metro area. If you're facing a water emergency, they are a well-regarded local option worth contacting first.
+For Houston residents dealing with water damage, response time and reliability matter enormously. Zenith Disaster Clean Up's near-perfect 4.9-star rating — earned across nearly 400 reviews — suggests a consistent track record of customer satisfaction. Located on N Shepherd Dr in the 77091 area, they are well-positioned to serve both north Houston neighborhoods and the broader metro area. If you're facing a water emergency, they are a well-regarded local option worth contacting first.
 
 ---
 

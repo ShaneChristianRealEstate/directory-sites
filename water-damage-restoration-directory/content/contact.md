@@ -5,8 +5,12 @@ title: Contact Us
 type: page
 ---
 
-Have a question about a listing, want to suggest a business, or need to report incorrect information?
+Email us at **[hello@waterdamagerepairsnearme.com](mailto:hello@waterdamagerepairsnearme.com)**.
 
-Fill out the form below or email us directly.
+Write to us if you want to do any of these things:
 
-*Note: We list businesses based on publicly available information. To request a listing update, please include the business name, city, and the correction needed.*
+1. Report a wrong phone number, address, or website in a listing.
+2. Ask us to correct or remove a listing for your business.
+3. Suggest a business or a topic for a guide.
+
+Please include the business name, the city, and the change you need. We read every message. We cannot give repair or booking help. Please call the business directly for that.
