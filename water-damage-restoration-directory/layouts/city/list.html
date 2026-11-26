@@ -38,29 +38,37 @@
 </div>
 {{ end }}{{ end }}
 
-<div class="page-content">
-  {{ .Content }}
-</div>
+
+<!-- Quick safety steps -->
+<aside class="while-you-wait">
+  <strong>Water coming in now?</strong> Shut off the main water valve. If water is near outlets or appliances, turn off power at the breaker. Take photos for your insurer, then call a company below.
+</aside>
 
 <!-- Business listings from data file -->
 {{ $citySlug := .File.Dir | path.Base }}
 {{ $businesses := index hugo.Data.businesses $citySlug }}
 {{ if $businesses }}
 <section class="business-listings">
-  <h2>Top {{ $.Site.Params.niche | title }} Providers in {{ .Params.city }}</h2>
+  <h2>{{ $.Site.Params.niche | title }} Companies in {{ .Params.city }}</h2>
+  <p class="listing-note">{{ len $businesses }} companies, sorted by Google rating and review count. Data from Google Maps (collected 2026); we do not inspect or endorse these companies. <a href="/methodology/">How we build listings</a>.</p>
   <div class="business-grid">
     {{ range $businesses }}
     <div class="business-card">
       <h3><a href="{{ $.RelPermalink }}{{ .slug }}/">{{ .name }}</a></h3>
       {{ if .rating }}<div class="rating">⭐ {{ .rating }} ({{ .reviews }} reviews)</div>{{ end }}
       {{ if .address }}<p class="address">📍 {{ .address }}</p>{{ end }}
-      {{ if .phone }}<p class="phone">📞 <a href="tel:{{ .phone }}">{{ .phone }}</a></p>{{ end }}
+      {{ if .phone }}<p class="phone"><a class="call-btn" href="tel:{{ .phone }}">📞 Call {{ .phone }}</a></p>{{ end }}
       {{ if .website }}<p><a href="{{ .website }}" rel="noopener noreferrer" target="_blank">Visit Website →</a></p>{{ end }}
     </div>
     {{ end }}
   </div>
 </section>
 {{ end }}
+
+<div class="page-content city-guide">
+  <h2 class="guide-heading">Guide: Hiring a Water Damage Company in {{ .Params.city }}</h2>
+  {{ .Content }}
+</div>
 
 {{ partial "faq.html" . }}
 

@@ -256,3 +256,10 @@ main.container { padding-top: 2rem; padding-bottom: 3rem; }
   .business-grid { grid-template-columns: 1fr; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 }
+
+.listing-note { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
+.while-you-wait { background: #fff7e6; border-left: 4px solid #e8a317; padding: 0.75rem 1rem; margin: 1rem 0; font-size: 0.95rem; }
+.call-btn { display: inline-block; background: #1a56db; color: #fff !important; padding: 0.5rem 0.9rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.call-btn:hover { background: #1344b0; }
+.business-card .phone { margin: 0.5rem 0; }
+.guide-heading { margin-top: 2rem; }
