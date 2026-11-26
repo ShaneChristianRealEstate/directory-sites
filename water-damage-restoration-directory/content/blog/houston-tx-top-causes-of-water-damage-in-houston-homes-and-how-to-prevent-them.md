@@ -1,7 +1,7 @@
 ---
 city: Houston TX
 date: '2026-06-05'
-description: water damage prevention Houston
+description: "Learn the most common causes of water damage in Houston homes, from storm-related roof leaks to plumbing failures, plus practical steps to prevent each one."
 keywords:
 - water damage prevention Houston
 - houston-tx

@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: storm water damage Kansas City MO
+description: "Learn how storm and flash flood damage happens in Kansas City, what to do during and after a flood, and how to protect your home and foundation."
 keywords:
 - storm water damage Kansas City MO
 - kansas-city-mo

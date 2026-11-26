@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-02'
-description: water damage Austin Texas
+description: "Learn how Austin's drought-and-downpour rainfall cycle, local geography, and aging pipes lead to home water damage and how to prepare for it."
 keywords:
 - water damage Austin Texas
 - austin-tx

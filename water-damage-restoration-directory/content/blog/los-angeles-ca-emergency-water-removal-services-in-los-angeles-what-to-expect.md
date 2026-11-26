@@ -1,7 +1,7 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: emergency water removal Los Angeles CA
+description: "Learn what happens during emergency water removal in Los Angeles, from the first call to drying and restoration, plus how to choose a company."
 keywords:
 - emergency water removal Los Angeles CA
 - los-angeles-ca

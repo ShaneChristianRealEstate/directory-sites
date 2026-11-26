@@ -1,7 +1,7 @@
 ---
 city: Tampa FL
 date: '2026-06-03'
-description: water damage restoration Tampa FL
+description: "Learn how to choose a reliable water damage restoration company in Tampa, what the full restoration process involves, and what to ask before you hire."
 keywords:
 - water damage restoration Tampa FL
 - tampa-fl

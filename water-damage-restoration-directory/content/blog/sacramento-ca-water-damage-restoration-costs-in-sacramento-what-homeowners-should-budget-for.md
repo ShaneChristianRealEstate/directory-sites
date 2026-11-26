@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: water damage restoration cost Sacramento CA
+description: "Learn what water damage restoration typically costs in Sacramento, what drives the price up, and how to budget for cleanup, drying, and repairs."
 keywords:
 - water damage restoration cost Sacramento CA
 - sacramento-ca

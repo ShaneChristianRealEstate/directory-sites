@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: anniversary restaurants new york
+description: "A curated shortlist of New York restaurants for anniversary dinners, from intimate tasting menus to candlelit tables with skyline and river views."
 keywords:
 - anniversary restaurants new york
 - new-york-ny

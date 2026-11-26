@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: water damage prevention New York City
+description: "Learn the main causes of water damage in NYC apartments, from aging pipes to seasonal weather, and practical steps to prevent leaks and costly repairs."
 keywords:
 - water damage prevention New York City
 - new-york-ny

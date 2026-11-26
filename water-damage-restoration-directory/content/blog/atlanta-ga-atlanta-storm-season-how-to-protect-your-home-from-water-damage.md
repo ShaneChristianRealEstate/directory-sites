@@ -1,7 +1,7 @@
 ---
 city: Atlanta GA
 date: '2026-06-03'
-description: storm water damage repair Atlanta
+description: "Learn how to prepare your Atlanta home for spring storms, tropical moisture, and ice before, during, and after severe weather to prevent water damage."
 keywords:
 - storm water damage repair Atlanta
 - atlanta-ga

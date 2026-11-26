@@ -1,7 +1,7 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: rain water damage Portland OR
+description: "Learn how Portland's long rainy season leads to water damage in homes, where it typically starts, and which steps help protect your property."
 keywords:
 - rain water damage Portland OR
 - portland-or

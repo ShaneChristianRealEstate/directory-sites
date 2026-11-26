@@ -1,7 +1,7 @@
 ---
 city: New Orleans LA
 date: '2026-06-04'
-description: anniversary restaurants new orleans
+description: "Find the best anniversary dinner spots in New Orleans, from historic French Quarter fine dining to romantic riverside tables for a memorable night."
 keywords:
 - anniversary restaurants new orleans
 - new-orleans-la

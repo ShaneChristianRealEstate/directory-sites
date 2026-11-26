@@ -1,7 +1,8 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: anniversary restaurants san diego
+description: "Find the best anniversary dinner spots in San Diego, from oceanfront terraces in La Jolla to intimate neighborhood bistros for a romantic celebration."
+lastmod: '2026-11-26'
 keywords:
 - anniversary restaurants san diego
 - san-diego-ca
@@ -49,7 +50,6 @@ For a true rooftop dining experience, **Estancia La Jolla Hotel & Spa's Mustangs
 
 ## Hidden Gems in Little Italy and Hillcrest
 
-San Diego's most romantic neighborhood dining tends to happen off the main tourist path. **Cucina Sorella** in Hillcrest is a beloved neighborhood Italian restaurant with exposed brick, low lighting, and handmade pasta that feels like it was made specifically for romantic occasions. It's the kind of place locals bring their partners on birthdays and anniversaries year after year.
 
 In Little Italy, **Bencotto** offers a similarly authentic Italian experience with a cozy, European feel. The piazza setting, handmade tagliatelle, and outstanding Barolo selection make it ideal for couples who appreciate understated elegance over spectacle.
 

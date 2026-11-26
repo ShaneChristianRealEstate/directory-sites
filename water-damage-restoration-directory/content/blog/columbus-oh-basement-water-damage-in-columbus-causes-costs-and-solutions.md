@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: basement water damage Columbus OH
+description: "Learn what causes basement water damage in Columbus OH, what repairs typically cost, and how to limit harm and choose lasting fixes for local clay soil."
 keywords:
 - basement water damage Columbus OH
 - columbus-oh

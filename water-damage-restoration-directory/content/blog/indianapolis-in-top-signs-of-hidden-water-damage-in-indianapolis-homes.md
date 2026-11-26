@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: hidden water damage Indianapolis IN
+description: "Learn the key warning signs of hidden water damage in Indianapolis homes, from musty odors and stains to soft floors, so you can catch problems early."
 keywords:
 - hidden water damage Indianapolis IN
 - indianapolis-in

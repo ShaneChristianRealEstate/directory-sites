@@ -1,7 +1,8 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: things to do for couples los angeles
+description: "Explore things to do in Los Angeles for couples, from Griffith Observatory sunsets to rooftop dinners and coastal walks, plus ideas for any occasion."
+lastmod: '2026-11-26'
 keywords:
 - things to do for couples los angeles
 - los-angeles-ca
@@ -37,7 +38,7 @@ As the day winds down, Abbot Kinney transforms into prime dinner territory. The 
 
 ## Wine, Art, and Golden Hour in Malibu
 
-Malibu is where LA couples go when they want to feel like they've escaped the city without actually leaving it. The **Malibu Wine Safari** or a visit to **Cornell Winery and Saddlerock Ranch** offers a genuinely unique experience — sipping rosé among rolling vineyards with the Santa Monica Mountains as your backdrop.
+Malibu is where LA couples go when they want to feel like they've escaped the city without actually leaving it. A visit to **Cornell Winery and Saddlerock Ranch** is one way to do it — sipping rosé among rolling vineyards with the Santa Monica Mountains as your backdrop.
 
 If you prefer ocean views with your glass, the restaurants along **PCH (Pacific Coast Highway)** deliver spectacular sunset dining. Think open-air terraces, crashing waves just steps away, and menus built around fresh local seafood.
 

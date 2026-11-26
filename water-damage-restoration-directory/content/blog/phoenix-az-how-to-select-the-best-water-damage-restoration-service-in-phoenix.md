@@ -1,7 +1,7 @@
 ---
 city: Phoenix AZ
 date: '2026-06-02'
-description: water damage restoration Phoenix AZ
+description: "Learn what full-scope water damage restoration includes and what to check before hiring a Phoenix provider, so you can act quickly and choose wisely."
 keywords:
 - water damage restoration Phoenix AZ
 - phoenix-az

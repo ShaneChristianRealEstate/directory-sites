@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: water damage wet season Sacramento CA
+description: "Learn why Sacramento's wet season causes home water damage, how to spot early warning signs, and which steps protect your house and budget."
 keywords:
 - water damage wet season Sacramento CA
 - sacramento-ca

@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: water damage restoration Indianapolis IN
+description: "Learn what to look for in a water damage restoration company in Indianapolis, IN, what questions to ask, and how to avoid costly hiring mistakes."
 keywords:
 - water damage restoration Indianapolis IN
 - indianapolis-in

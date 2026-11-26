@@ -1,7 +1,7 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: basement flooding Minneapolis MN
+description: "Learn how to prevent spring basement flooding in Minneapolis, with tips on grading, gutters, and sump pumps to protect your home and finished basement."
 keywords:
 - basement flooding Minneapolis MN
 - minneapolis-mn

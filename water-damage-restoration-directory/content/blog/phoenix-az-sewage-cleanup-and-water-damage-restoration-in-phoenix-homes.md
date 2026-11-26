@@ -1,7 +1,7 @@
 ---
 city: Phoenix AZ
 date: '2026-06-02'
-description: sewage cleanup Phoenix AZ
+description: "Learn what to do in the first hours after sewage backup or water damage in your Phoenix home, what to avoid, and how to reduce health risks and mold."
 keywords:
 - sewage cleanup Phoenix AZ
 - phoenix-az

@@ -1,7 +1,7 @@
 ---
 city: Seattle WA
 date: '2026-06-03'
-description: mold remediation Seattle WA
+description: "Learn how to prevent mold after water damage in Seattle's wet climate, with fast drying steps and tips on when to call a remediation pro."
 keywords:
 - mold remediation Seattle WA
 - seattle-wa

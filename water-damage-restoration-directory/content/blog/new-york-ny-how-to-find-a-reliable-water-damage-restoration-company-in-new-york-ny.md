@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: water damage restoration New York NY
+description: "Learn how to choose a reliable water damage restoration company in New York, NY, including what restoration involves and what to ask before you hire."
 keywords:
 - water damage restoration New York NY
 - new-york-ny

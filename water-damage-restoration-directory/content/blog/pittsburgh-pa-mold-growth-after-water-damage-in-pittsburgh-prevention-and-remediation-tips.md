@@ -1,7 +1,7 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: mold remediation after water damage Pittsburgh PA
+description: "Learn how to prevent mold after water damage in Pittsburgh homes, what to do in the first 48 hours, and when to bring in professional remediation."
 keywords:
 - mold remediation after water damage Pittsburgh PA
 - pittsburgh-pa

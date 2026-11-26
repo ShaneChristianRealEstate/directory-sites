@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: water damage restoration Columbus OH
+description: "Get a clear checklist for choosing a Columbus, OH water damage restoration company, covering certifications, pricing, and questions to ask before you hire."
 keywords:
 - water damage restoration Columbus OH
 - columbus-oh

@@ -1,7 +1,7 @@
 ---
 city: San Antonio TX
 date: '2026-06-03'
-description: water damage restoration San Antonio TX
+description: "Learn what to look for in a water damage restoration company in San Antonio, what questions to ask, and how to avoid costly mistakes during an emergency."
 keywords:
 - water damage restoration San Antonio TX
 - san-antonio-tx

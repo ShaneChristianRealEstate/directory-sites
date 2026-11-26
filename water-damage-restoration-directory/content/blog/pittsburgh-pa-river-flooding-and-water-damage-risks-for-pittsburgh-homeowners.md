@@ -1,7 +1,7 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: flood water damage Pittsburgh PA
+description: "Covers river flood risks for Pittsburgh homeowners, including neighborhood threats, how to prepare before water rises, and steps to take during flooding."
 keywords:
 - flood water damage Pittsburgh PA
 - pittsburgh-pa

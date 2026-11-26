@@ -1,7 +1,7 @@
 ---
 city: Las Vegas NV
 date: '2026-06-03'
-description: flash flood damage repair Las Vegas
+description: "Learn how to assess, clean up, and repair flash flood water damage in Las Vegas homes, plus why desert monsoon storms cause it so quickly."
 keywords:
 - flash flood damage repair Las Vegas
 - las-vegas-nv

@@ -1,7 +1,7 @@
 ---
 city: Nashville TN
 date: '2026-06-03'
-description: water damage assessment Nashville TN
+description: "Learn how water damage insurance claims work in Nashville, TN, what policies cover, common exclusions, and how to document losses for a fair settlement."
 keywords:
 - water damage assessment Nashville TN
 - nashville-tn

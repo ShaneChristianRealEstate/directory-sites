@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: romantic weekend sacramento
+description: "A romantic Sacramento weekend itinerary with day-by-day plans for Old Sacramento, riverside sunsets, farm-fresh dinners, and quiet evenings for two."
 keywords:
 - romantic weekend sacramento
 - sacramento-ca

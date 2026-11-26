@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: anniversary restaurants sacramento
+description: "Discover Sacramento's best anniversary dinner spots, from riverside views to farm to fork fine dining, with picks for every milestone year."
 keywords:
 - anniversary restaurants sacramento
 - sacramento-ca

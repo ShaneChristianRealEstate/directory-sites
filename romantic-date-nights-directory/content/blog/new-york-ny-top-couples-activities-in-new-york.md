@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: things to do for couples new york
+description: "Discover romantic activities for couples in New York City, from strolls through the West Village to candlelit dinners and evenings in Central Park."
 keywords:
 - things to do for couples new york
 - new-york-ny

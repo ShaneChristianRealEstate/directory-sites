@@ -1,7 +1,7 @@
 ---
 city: Dallas TX
 date: '2026-06-02'
-description: water damage restoration Dallas TX
+description: "Learn how to choose a trusted water damage restoration contractor in Dallas, what services to expect, and what questions to ask before you hire."
 keywords:
 - water damage restoration Dallas TX
 - dallas-tx

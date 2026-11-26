@@ -1,7 +1,7 @@
 ---
 city: Nashville TN
 date: '2026-06-04'
-description: romantic weekend nashville
+description: "Plan a romantic Nashville weekend from Friday evening to Sunday afternoon, with Germantown dinners, candlelit venues, skyline views, and live music."
 keywords:
 - romantic weekend nashville
 - nashville-tn

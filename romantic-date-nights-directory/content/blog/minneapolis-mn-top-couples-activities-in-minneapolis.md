@@ -1,7 +1,7 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: things to do for couples minneapolis
+description: "Discover things to do in Minneapolis for couples, including North Loop dinners, lakeside walks, and cocktail bars for date nights and anniversaries."
 keywords:
 - things to do for couples minneapolis
 - minneapolis-mn

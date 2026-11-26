@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: romantic weekend columbus
+description: "Plan a romantic Columbus weekend from Friday evening to Sunday afternoon with wine bars, candlelit dinners, waterfront walks, and boutique hotels."
 keywords:
 - romantic weekend columbus
 - columbus-oh

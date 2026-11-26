@@ -1,7 +1,7 @@
 ---
 city: Atlanta GA
 date: '2026-06-03'
-description: mold remediation Atlanta GA
+description: "Learn how to spot mold after water damage in Atlanta homes, when to call a professional, and the steps to safely clean up and prevent regrowth."
 keywords:
 - mold remediation Atlanta GA
 - atlanta-ga

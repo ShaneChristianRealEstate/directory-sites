@@ -1,7 +1,7 @@
 ---
 city: Houston TX
 date: '2026-06-05'
-description: things to do for couples houston
+description: "Discover romantic things to do for couples in Houston, from candlelit dinners in the Heights and Montrose to garden walks and stargazing spots."
 keywords:
 - things to do for couples houston
 - houston-tx

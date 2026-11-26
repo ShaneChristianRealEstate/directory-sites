@@ -1,7 +1,7 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: things to do for couples portland
+description: "Plan a romantic Portland day for two with ideas like Pearl District dining, cozy bookshops, forest trails, and candlelit cocktail bars."
 keywords:
 - things to do for couples portland
 - portland-or

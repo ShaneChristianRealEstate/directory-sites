@@ -1,7 +1,7 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: anniversary restaurants portland
+description: "Explore Portland's best anniversary dinner spots, from Pearl District townhouses to Willamette farm tables, plus tips for planning a memorable night."
 keywords:
 - anniversary restaurants portland
 - portland-or

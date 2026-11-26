@@ -1,7 +1,7 @@
 ---
 city: Orlando FL
 date: '2026-06-03'
-description: storm flood damage repair Orlando
+description: "Learn the first steps after sudden Orlando home flooding from a thunderstorm, including safety checks, water removal, and insurance documentation."
 keywords:
 - storm flood damage repair Orlando
 - orlando-fl

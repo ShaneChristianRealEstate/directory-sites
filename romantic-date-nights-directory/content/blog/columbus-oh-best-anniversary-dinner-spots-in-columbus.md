@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: anniversary restaurants columbus
+description: "Find the best anniversary dinner spots in Columbus, OH, with neighborhood picks, romantic atmosphere tips, and ideas for making the evening memorable."
 keywords:
 - anniversary restaurants columbus
 - columbus-oh

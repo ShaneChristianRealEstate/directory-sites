@@ -1,7 +1,7 @@
 ---
 city: San Antonio TX
 date: '2026-06-03'
-description: sewage cleanup San Antonio TX
+description: "Learn practical steps San Antonio homeowners can take now to prevent sewage backups and water damage from aging sewer lines and heavy storm rain."
 keywords:
 - sewage cleanup San Antonio TX
 - san-antonio-tx

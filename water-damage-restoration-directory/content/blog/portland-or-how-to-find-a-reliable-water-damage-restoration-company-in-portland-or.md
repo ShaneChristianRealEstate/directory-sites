@@ -1,7 +1,7 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: water damage restoration Portland OR
+description: "Learn how to choose a reliable water damage restoration company in Portland, OR, including which certifications to look for and red flags to avoid."
 keywords:
 - water damage restoration Portland OR
 - portland-or

@@ -1,7 +1,7 @@
 ---
 city: Miami FL
 date: '2026-06-03'
-description: hurricane flood damage repair Miami
+description: "Learn the steps for hurricane water damage cleanup in Miami, from safety and re-entry to preventing mold and navigating restoration after flooding."
 keywords:
 - hurricane flood damage repair Miami
 - miami-fl

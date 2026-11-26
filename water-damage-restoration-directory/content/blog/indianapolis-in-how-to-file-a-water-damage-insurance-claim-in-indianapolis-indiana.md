@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: water damage insurance claim Indianapolis IN
+description: "Learn how to file a water damage insurance claim in Indianapolis, including first-day steps, documenting losses, and reviewing your homeowner's policy."
 keywords:
 - water damage insurance claim Indianapolis IN
 - indianapolis-in

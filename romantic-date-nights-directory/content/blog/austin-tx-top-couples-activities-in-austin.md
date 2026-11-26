@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-04'
-description: things to do for couples austin
+description: "Discover top Austin date ideas for couples, from live music on Sixth Street and riverside strolls to wine bars and candlelit dinners in the city."
 keywords:
 - things to do for couples austin
 - austin-tx

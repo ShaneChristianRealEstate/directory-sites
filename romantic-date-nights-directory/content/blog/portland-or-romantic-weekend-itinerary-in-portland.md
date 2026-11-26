@@ -1,7 +1,8 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: romantic weekend portland
+description: "Plan a two-day romantic weekend in Portland, OR with a guided schedule of dinners, evening strolls, bookshops, and rooftop drinks for two."
+lastmod: '2026-11-26'
 keywords:
 - romantic weekend portland
 - portland-or
@@ -51,7 +52,6 @@ Afterward, if energy allows, drive or rideshare to the **Hoyt Arboretum** trailh
 
 Saturday evening deserves a proper dinner, and **Northwest Portland's Nob Hill neighborhood** delivers some of the city's most romantic dining rooms. **Ava Gene's** on nearby SE Division is worth the short drive — a vegetable-forward Italian menu presented with genuine artistry in a beautifully lit space. For something more intimate and classic, **Paley's Place** in Nob Hill itself is a Victorian-era farmhouse turned beloved bistro, serving Pacific Northwest cuisine that feels like a love letter to Oregon.
 
-After dinner, make your way back toward the Pearl for a final drink at **Pepe Le Moko**, a subterranean cocktail bar tucked beneath the Ace Hotel. It's cozy, candlelit, and exactly the kind of place where a great conversation happens without anyone noticing two hours have passed.
 
 **Tip:** Reservations at both Ava Gene's and Paley's Place fill up quickly on Saturday nights. Book a week ahead.
 
@@ -61,7 +61,6 @@ After dinner, make your way back toward the Pearl for a final drink at **Pepe Le
 
 No **romantic weekend in Portland** is complete without a Sunday morning at **Powell's City of Books** on West Burnside — the largest independent bookstore in the world. Give yourselves an hour to wander separately, then find each other and share what you discovered. Pick out a book for the other person. It's simple, it's intimate, and it costs almost nothing.
 
-Close out the weekend with brunch at **Tasty n Daughters** on NW 23rd Avenue, where the menu is playful and generous and the atmosphere feels like a Sunday morning should — unhurried, nourishing, full of good things.
 
 ---
 

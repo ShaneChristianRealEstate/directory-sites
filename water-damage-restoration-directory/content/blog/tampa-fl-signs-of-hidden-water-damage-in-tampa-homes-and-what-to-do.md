@@ -1,7 +1,7 @@
 ---
 city: Tampa FL
 date: '2026-06-03'
-description: water damage assessment Tampa FL
+description: "Learn the early warning signs of hidden water damage in Tampa homes, why local climate raises the risk, and when to call a professional for repairs."
 keywords:
 - water damage assessment Tampa FL
 - tampa-fl

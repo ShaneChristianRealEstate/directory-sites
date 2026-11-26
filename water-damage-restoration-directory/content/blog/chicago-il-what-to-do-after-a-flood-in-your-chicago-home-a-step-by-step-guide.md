@@ -1,7 +1,7 @@
 ---
 city: Chicago IL
 date: '2026-06-03'
-description: emergency flood damage repair Chicago
+description: "Step-by-step guide to what to do after a flood in your Chicago home, covering safety first, water removal, damage control, and insurance claims."
 keywords:
 - emergency flood damage repair Chicago
 - chicago-il

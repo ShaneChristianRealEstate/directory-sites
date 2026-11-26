@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: water damage restoration process Columbus OH
+description: "Learn each stage of water damage restoration in Columbus, OH, from emergency calls and drying to mold prevention and repairs, so you know what to expect."
 keywords:
 - water damage restoration process Columbus OH
 - columbus-oh

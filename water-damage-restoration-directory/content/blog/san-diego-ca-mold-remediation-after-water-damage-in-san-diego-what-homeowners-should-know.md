@@ -1,7 +1,7 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: mold remediation San Diego CA
+description: "Learn how mold remediation after water damage works in San Diego, how to spot early warning signs, and when to call a professional before costs climb."
 keywords:
 - mold remediation San Diego CA
 - san-diego-ca

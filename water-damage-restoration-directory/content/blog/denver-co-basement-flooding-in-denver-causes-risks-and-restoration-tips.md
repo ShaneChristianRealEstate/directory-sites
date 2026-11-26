@@ -1,7 +1,7 @@
 ---
 city: Denver CO
 date: '2026-06-02'
-description: basement flooding cleanup Denver CO
+description: "Learn the main causes of basement flooding in Denver, the risks of leaving water damage untreated, and practical steps for cleanup and restoration."
 keywords:
 - basement flooding cleanup Denver CO
 - denver-co

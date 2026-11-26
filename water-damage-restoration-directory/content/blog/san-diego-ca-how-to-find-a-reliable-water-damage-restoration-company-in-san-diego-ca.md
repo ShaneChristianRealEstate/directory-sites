@@ -1,7 +1,7 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: water damage restoration San Diego CA
+description: "Learn what to look for in a licensed water damage restoration company in San Diego, which red flags to avoid, and how to act fast after a leak."
 keywords:
 - water damage restoration San Diego CA
 - san-diego-ca

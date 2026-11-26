@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-02'
-description: emergency water removal Austin TX
+description: "Learn the first steps to take after a flood in Austin, TX, how to limit mold and structural damage, and how to choose an emergency water removal company."
 keywords:
 - emergency water removal Austin TX
 - austin-tx

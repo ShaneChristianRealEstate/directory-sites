@@ -1,7 +1,7 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: things to do for couples san diego
+description: "Discover romantic things to do in San Diego, including sunset sailing, harbor dinners, sunset hikes, and ideas for anniversaries and weekend getaways."
 keywords:
 - things to do for couples san diego
 - san-diego-ca

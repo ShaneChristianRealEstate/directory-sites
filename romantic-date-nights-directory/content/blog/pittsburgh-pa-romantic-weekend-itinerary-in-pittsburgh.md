@@ -1,7 +1,7 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: romantic weekend pittsburgh
+description: "Plan a romantic weekend in Pittsburgh with a day-by-day itinerary covering riverside views, hilltop neighborhoods, and standout restaurants for couples."
 keywords:
 - romantic weekend pittsburgh
 - pittsburgh-pa

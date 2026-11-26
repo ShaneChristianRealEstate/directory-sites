@@ -1,7 +1,7 @@
 ---
 city: Nashville TN
 date: '2026-06-04'
-description: things to do for couples nashville
+description: "Find romantic Nashville date ideas, from candlelit honky tonks and dawn hikes to East Nashville strolls, for anniversaries or spontaneous weekends."
 keywords:
 - things to do for couples nashville
 - nashville-tn

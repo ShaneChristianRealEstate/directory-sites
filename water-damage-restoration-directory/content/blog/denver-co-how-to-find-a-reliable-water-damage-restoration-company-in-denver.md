@@ -1,7 +1,7 @@
 ---
 city: Denver CO
 date: '2026-06-02'
-description: water damage restoration Denver CO
+description: "Learn what to look for, which questions to ask, and which red flags to avoid when choosing a water damage restoration company in Denver, CO."
 keywords:
 - water damage restoration Denver CO
 - denver-co

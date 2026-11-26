@@ -1,7 +1,7 @@
 ---
 city: Nashville TN
 date: '2026-06-03'
-description: water damage restoration Nashville TN
+description: "Learn how to choose a reliable water damage restoration company in Nashville, what to ask before you hire, and what red flags to avoid."
 keywords:
 - water damage restoration Nashville TN
 - nashville-tn

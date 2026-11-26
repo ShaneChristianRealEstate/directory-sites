@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: water damage restoration Kansas City MO
+description: "Learn how to choose a reliable water damage restoration company in Kansas City, MO, with the services to expect and key questions to ask before hiring."
 keywords:
 - water damage restoration Kansas City MO
 - kansas-city-mo

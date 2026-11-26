@@ -1,7 +1,7 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: water damage causes San Diego CA
+description: "Learn the main causes of water damage in San Diego homes, including aging pipes, storm runoff, and coastal humidity, plus fixes for each one."
 keywords:
 - water damage causes San Diego CA
 - san-diego-ca

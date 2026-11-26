@@ -1,7 +1,7 @@
 ---
 city: Phoenix AZ
 date: '2026-06-02'
-description: flood damage repair Phoenix AZ
+description: "Learn how Phoenix monsoon storms cause flash floods, roof leaks, and drainage backups, plus how to protect your home before and after rain hits."
 keywords:
 - flood damage repair Phoenix AZ
 - phoenix-az

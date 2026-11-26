@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-02'
-description: water damage restoration Austin TX
+description: "Learn what to look for when choosing an Austin, TX water damage restoration service, including credentials, insurance, and response time."
 keywords:
 - water damage restoration Austin TX
 - austin-tx

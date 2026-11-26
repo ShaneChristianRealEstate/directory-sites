@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: romantic weekend kansas city
+description: "A romantic weekend itinerary for two in Kansas City, MO, covering the Crossroads Arts District, live jazz, barbecue dinners, and neighborhood walks."
 keywords:
 - romantic weekend kansas city
 - kansas-city-mo

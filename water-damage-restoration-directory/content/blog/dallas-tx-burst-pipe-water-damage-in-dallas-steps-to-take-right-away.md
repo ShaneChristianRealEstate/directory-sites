@@ -1,7 +1,7 @@
 ---
 city: Dallas TX
 date: '2026-06-02'
-description: burst pipe repair Dallas TX
+description: "Learn the first steps to take after a burst pipe in Dallas, from shutting off the water to documenting damage and arranging professional restoration."
 keywords:
 - burst pipe repair Dallas TX
 - dallas-tx

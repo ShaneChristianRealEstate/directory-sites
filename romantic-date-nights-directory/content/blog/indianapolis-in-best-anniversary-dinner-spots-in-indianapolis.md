@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: anniversary restaurants indianapolis
+description: "Discover top anniversary dinner spots in Indianapolis, from downtown fine dining to Broad Ripple favorites, plus tips for planning a milestone night."
 keywords:
 - anniversary restaurants indianapolis
 - indianapolis-in

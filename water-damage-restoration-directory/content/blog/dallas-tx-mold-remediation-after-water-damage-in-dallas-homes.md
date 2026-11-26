@@ -1,7 +1,7 @@
 ---
 city: Dallas TX
 date: '2026-06-02'
-description: mold remediation Dallas TX
+description: "Learn how mold remediation after water damage works in Dallas homes, from the first steps to protect your property to when you need a pro."
 keywords:
 - mold remediation Dallas TX
 - dallas-tx

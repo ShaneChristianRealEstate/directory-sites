@@ -1,7 +1,7 @@
 ---
 city: Houston TX
 date: '2026-06-05'
-description: flood damage repair Houston TX
+description: "Learn the steps to take after a flood in Houston, from safety checks and water removal to drying, cleanup, and repairs that protect your home."
 keywords:
 - flood damage repair Houston TX
 - houston-tx

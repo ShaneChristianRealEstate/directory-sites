@@ -1,7 +1,7 @@
 ---
 city: Portland OR
 date: '2026-06-05'
-description: sewage cleanup Portland OR
+description: "Learn what to do right after sewage backs up into your Portland home, which cleanup steps are safe to do yourself, and when to call a certified pro."
 keywords:
 - sewage cleanup Portland OR
 - portland-or

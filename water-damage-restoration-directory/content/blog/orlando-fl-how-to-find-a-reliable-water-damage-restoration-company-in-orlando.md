@@ -1,7 +1,7 @@
 ---
 city: Orlando FL
 date: '2026-06-03'
-description: water damage restoration Orlando FL
+description: "Learn how to choose a reliable Orlando water damage restoration company, including which certifications matter and which questions to ask before you hire."
 keywords:
 - water damage restoration Orlando FL
 - orlando-fl

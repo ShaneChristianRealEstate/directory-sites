@@ -1,7 +1,7 @@
 ---
 city: Charlotte NC
 date: '2026-06-03'
-description: water damage restoration Charlotte NC
+description: "Learn how to choose a water damage restoration company in Charlotte, NC, what the process should include, and which warning signs to avoid before signing."
 keywords:
 - water damage restoration Charlotte NC
 - charlotte-nc

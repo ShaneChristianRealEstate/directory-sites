@@ -1,7 +1,7 @@
 ---
 city: Chicago IL
 date: '2026-06-04'
-description: romantic weekend chicago
+description: "A romantic Chicago weekend plan for two, from Gold Coast check-in through lakefront strolls and candlelit dinners to a slow Sunday farewell."
 keywords:
 - romantic weekend chicago
 - chicago-il

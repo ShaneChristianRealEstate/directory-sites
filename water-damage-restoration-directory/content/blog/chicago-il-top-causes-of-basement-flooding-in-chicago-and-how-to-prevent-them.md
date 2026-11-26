@@ -1,7 +1,7 @@
 ---
 city: Chicago IL
 date: '2026-06-03'
-description: basement flooding repair Chicago
+description: "Learn the main causes of basement flooding in Chicago, including sewer backups and heavy rain, plus practical ways to prevent water damage."
 keywords:
 - basement flooding repair Chicago
 - chicago-il

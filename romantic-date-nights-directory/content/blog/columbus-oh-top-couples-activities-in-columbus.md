@@ -1,7 +1,7 @@
 ---
 city: Columbus OH
 date: '2026-06-05'
-description: things to do for couples columbus
+description: "Discover couples activities in Columbus, Ohio, from Short North gallery strolls to riverside evenings, with plans for anniversaries or any night out."
 keywords:
 - things to do for couples columbus
 - columbus-oh

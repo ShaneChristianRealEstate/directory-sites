@@ -1,7 +1,7 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: things to do for couples pittsburgh
+description: "Find romantic things to do in Pittsburgh for couples, from Mount Washington sunsets to Strip District wine bars and easy weekend date ideas."
 keywords:
 - things to do for couples pittsburgh
 - pittsburgh-pa

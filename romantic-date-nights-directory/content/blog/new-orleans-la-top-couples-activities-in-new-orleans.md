@@ -1,7 +1,7 @@
 ---
 city: New Orleans LA
 date: '2026-06-04'
-description: things to do for couples new orleans
+description: "Discover romantic things to do for couples in New Orleans, from candlelit French Quarter dinners to moss-draped City Park strolls and easy date ideas."
 keywords:
 - things to do for couples new orleans
 - new-orleans-la

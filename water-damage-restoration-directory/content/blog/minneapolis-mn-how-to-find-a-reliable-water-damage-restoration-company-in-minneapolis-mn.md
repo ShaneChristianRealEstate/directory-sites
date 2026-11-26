@@ -1,7 +1,7 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: water damage restoration Minneapolis MN
+description: "Learn how to pick a reliable Minneapolis water damage restoration company, including which credentials matter and what to ask before you sign."
 keywords:
 - water damage restoration Minneapolis MN
 - minneapolis-mn

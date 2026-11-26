@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: basement flood cleanup New York NY
+description: "Learn the step-by-step actions to take after a basement flood in New York, from electrical safety and water removal to cleanup and protecting your home."
 keywords:
 - basement flood cleanup New York NY
 - new-york-ny

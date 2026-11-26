@@ -1,7 +1,7 @@
 ---
 city: Tampa FL
 date: '2026-06-03'
-description: flood damage repair Tampa FL
+description: "Learn how to prepare a Tampa home for flood season, from checking your flood zone to protecting structure, belongings, and family with practical steps."
 keywords:
 - flood damage repair Tampa FL
 - tampa-fl

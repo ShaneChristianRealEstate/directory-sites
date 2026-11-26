@@ -1,7 +1,7 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: romantic weekend los angeles
+description: "Plan a romantic weekend in Los Angeles with a day-by-day itinerary covering sunset views, candlelit dinners, canyon drives, and slow time together."
 keywords:
 - romantic weekend los angeles
 - los-angeles-ca

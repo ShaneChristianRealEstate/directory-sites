@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: romantic weekend indianapolis
+description: "Get a romantic weekend plan for Indianapolis with candlelit dinners, Cultural Trail strolls, and slow Saturday and Sunday afternoons together."
 keywords:
 - romantic weekend indianapolis
 - indianapolis-in

@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-04'
-description: romantic weekend austin
+description: "A day-by-day plan for a romantic weekend in Austin, covering where to stay, evening patios, live music, and slow-paced daytime outings for two."
 keywords:
 - romantic weekend austin
 - austin-tx

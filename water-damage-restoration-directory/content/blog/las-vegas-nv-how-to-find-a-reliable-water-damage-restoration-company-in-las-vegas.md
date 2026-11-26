@@ -1,7 +1,7 @@
 ---
 city: Las Vegas NV
 date: '2026-06-03'
-description: water damage restoration Las Vegas NV
+description: "Learn what to look for in a water damage restoration company in Las Vegas, including credentials, key questions to ask, and costly mistakes to avoid."
 keywords:
 - water damage restoration Las Vegas NV
 - las-vegas-nv

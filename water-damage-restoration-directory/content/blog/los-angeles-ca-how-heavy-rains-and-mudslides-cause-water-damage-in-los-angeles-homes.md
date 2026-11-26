@@ -1,7 +1,7 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: rain water damage Los Angeles CA
+description: "Learn how heavy rain and mudslides cause water damage in Los Angeles homes, plus the warning signs and practical steps to protect your property."
 keywords:
 - rain water damage Los Angeles CA
 - los-angeles-ca

@@ -1,7 +1,7 @@
 ---
 city: Indianapolis IN
 date: '2026-06-05'
-description: things to do for couples indianapolis
+description: "Discover romantic date ideas in Indianapolis, from dinner on Mass Ave to riverside strolls and anniversary-worthy evenings for couples at any stage."
 keywords:
 - things to do for couples indianapolis
 - indianapolis-in

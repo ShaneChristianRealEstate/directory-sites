@@ -1,7 +1,8 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: anniversary restaurants minneapolis
+description: "Find the best anniversary dinner spots in Minneapolis, from moody North Loop bistros to cozy Linden Hills favorites, organized by neighborhood."
+lastmod: '2026-11-26'
 keywords:
 - anniversary restaurants minneapolis
 - minneapolis-mn
@@ -31,7 +32,7 @@ The North Loop neighborhood has transformed into Minneapolis's most stylish dini
 
 Few anniversary dinner settings rival a meal with a view of the Mississippi River. The historic Mill District neighborhood, just steps from the iconic Stone Arch Bridge, offers a combination of stunning scenery and exceptional cuisine that's hard to beat on a special night.
 
-**Cooks of Crocus Hill's events and supper clubs** aside, consider **Brit's Pub's rooftop** for a warm-weather anniversary aperitif, then move downtown for dinner at **Borough**, one of the city's most celebrated upscale American restaurants. Borough's small-plates format is ideal for couples — it naturally turns dinner into a shared, exploratory experience rather than two separate plates and polite conversation.
+**Cooks of Crocus Hill's events and supper clubs** aside, consider **Brit's Pub's rooftop** for a warm-weather anniversary aperitif.
 
 After dinner, a walk across the Stone Arch Bridge under the city lights is free, effortless, and genuinely unforgettable. It's the kind of moment that photographs itself.
 
@@ -41,7 +42,6 @@ After dinner, a walk across the Stone Arch Bridge under the city lights is free,
 
 For the big ones — the fifth, the tenth, the silver anniversary — you want a restaurant that feels like an *event.* Minneapolis has several exceptional fine dining destinations that deliver that sense of occasion from the moment you walk through the door.
 
-**The Bachelor Farmer** in the North Loop blends Scandinavian heritage with modern culinary technique in a beautifully restored warehouse space. The menu is thoughtful and seasonal, the wine list is well-curated, and the atmosphere manages to feel both elevated and genuinely warm.
 
 For something with old-world gravitas, **Manny's Steakhouse** in the Hyatt Regency has been a Minneapolis institution for decades. It's unapologetically classic — thick-cut steaks, tableside service, and an energy that suits celebration. If your partner appreciates a beautifully executed ribeye and a bold Cabernet, this is your room.
 
@@ -53,7 +53,6 @@ For something with old-world gravitas, **Manny's Steakhouse** in the Hyatt Regen
 
 Some of the most romantic anniversary dinners in Minneapolis happen far from the tourist trail. The Linden Hills and Kingfield neighborhoods, in particular, harbor intimate neighborhood restaurants with devoted regulars and menus that punch well above their profile.
 
-**Upton 43** in the Linden Hills area is the kind of quietly exceptional restaurant that locals guard like a secret. The seasonal American menu, attentive but unhurried service, and genuinely cozy interior make it ideal for couples who want great food without the downtown bustle.
 
 Meanwhile, **Meritage** in St. Paul — technically across the river, but absolutely worth including — is one of the region's finest French bistros. The moules frites are legendary, the cocktail list is inspired, and the space has the kind of effortless Parisian warmth that makes anniversary dinners feel cinematic.
 

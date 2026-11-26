@@ -1,7 +1,7 @@
 ---
 city: Austin TX
 date: '2026-06-04'
-description: anniversary restaurants austin
+description: "Find the best anniversary dinner spots in Austin, from downtown fine dining to Hill Country patio restaurants, with tips for picking the right one."
 keywords:
 - anniversary restaurants austin
 - austin-tx

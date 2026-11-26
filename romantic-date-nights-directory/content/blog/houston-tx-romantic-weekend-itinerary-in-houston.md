@@ -1,7 +1,7 @@
 ---
 city: Houston TX
 date: '2026-06-05'
-description: romantic weekend houston
+description: "Plan a romantic weekend in Houston with a day-by-day itinerary covering candlelit dinners, rooftop drinks, arts venues, and quiet garden walks for two."
 keywords:
 - romantic weekend houston
 - houston-tx

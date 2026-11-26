@@ -1,7 +1,8 @@
 ---
 city: Chicago IL
 date: '2026-06-04'
-description: anniversary restaurants chicago
+description: "Find anniversary dinner spots in Chicago, from fine dining and skyline views to cozy neighborhood restaurants, with tips for planning the evening."
+lastmod: '2026-11-26'
 keywords:
 - anniversary restaurants chicago
 - chicago-il
@@ -63,7 +64,6 @@ Some of the best **anniversary restaurants in Chicago** aren't defined by their 
 
 **Andy's Jazz Club** near the Magnificent Mile has been pouring cocktails and hosting live sets since 1951. It's not a white-tablecloth restaurant, but for couples who want the romance of real Chicago — smoky, soulful, and authentic — there's nowhere better for a late-night anniversary nightcap.
 
-For something more supper-club in spirit, **The Violet Hour** in Wicker Park is a legendary cocktail lounge with no signage on the door, velvet curtains dividing the room into intimate nooks, and some of the most inventive drinks in the city. Begin or end your anniversary evening here and let the mood wash over you completely.
 
 ---
 

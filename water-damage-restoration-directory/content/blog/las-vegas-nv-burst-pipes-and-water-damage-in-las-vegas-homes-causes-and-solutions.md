@@ -1,7 +1,7 @@
 ---
 city: Las Vegas NV
 date: '2026-06-03'
-description: pipe burst water damage repair Las Vegas
+description: "Learn why pipes burst in Las Vegas homes, what to do in the first critical minutes, and how professional water damage repair works to limit losses."
 keywords:
 - pipe burst water damage repair Las Vegas
 - las-vegas-nv

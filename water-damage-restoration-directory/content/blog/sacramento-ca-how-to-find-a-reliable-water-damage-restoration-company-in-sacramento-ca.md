@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: water damage restoration Sacramento CA
+description: "Learn what water damage restoration involves and how to choose a reliable Sacramento, CA company, with the right questions to ask before you hire."
 keywords:
 - water damage restoration Sacramento CA
 - sacramento-ca

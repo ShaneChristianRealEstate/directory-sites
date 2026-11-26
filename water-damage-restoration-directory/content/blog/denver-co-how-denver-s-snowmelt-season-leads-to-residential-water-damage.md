@@ -1,7 +1,7 @@
 ---
 city: Denver CO
 date: '2026-06-02'
-description: flood damage repair Denver Colorado
+description: "Learn how Denver's spring snowmelt moves through the Front Range into homes, and which steps help prevent costly water damage to your property."
 keywords:
 - flood damage repair Denver Colorado
 - denver-co

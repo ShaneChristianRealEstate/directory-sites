@@ -1,7 +1,7 @@
 ---
 city: Seattle WA
 date: '2026-06-03'
-description: water damage restoration Seattle WA
+description: "Learn how to spot a qualified water damage restoration company in Seattle, including key certifications and the right questions to ask before hiring."
 keywords:
 - water damage restoration Seattle WA
 - seattle-wa

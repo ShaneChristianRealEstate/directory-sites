@@ -1,7 +1,7 @@
 ---
 city: Charlotte NC
 date: '2026-06-03'
-description: flood damage repair Charlotte NC
+description: "Learn the most common water damage problems in Charlotte homes, from flooded basements to roof leaks, plus practical steps to fix each one."
 keywords:
 - flood damage repair Charlotte NC
 - charlotte-nc

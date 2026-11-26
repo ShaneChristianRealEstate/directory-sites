@@ -1,7 +1,7 @@
 ---
 city: New Orleans LA
 date: '2026-06-04'
-description: romantic weekend new orleans
+description: "Plan a romantic weekend in New Orleans with a day-by-day itinerary covering evening strolls, jazz, classic dinners, and quiet moments for two."
 keywords:
 - romantic weekend new orleans
 - new-orleans-la

@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: things to do for couples kansas city
+description: "Find romantic things to do for couples in Kansas City, from jazz clubs and rooftop views to Plaza strolls and fountain evenings for any occasion."
 keywords:
 - things to do for couples kansas city
 - kansas-city-mo

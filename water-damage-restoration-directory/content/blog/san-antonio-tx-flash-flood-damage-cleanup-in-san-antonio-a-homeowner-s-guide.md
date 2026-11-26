@@ -1,7 +1,7 @@
 ---
 city: San Antonio TX
 date: '2026-06-03'
-description: flash flood damage repair San Antonio
+description: "Learn what San Antonio homeowners should do after flash flood damage, from safety and mold prevention to structural checks and insurance claims."
 keywords:
 - flash flood damage repair San Antonio
 - san-antonio-tx

@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: anniversary restaurants kansas city
+description: "Find the best anniversary dinner spots in Kansas City, from candlelit steakhouses to rooftop wine bars, plus tips for planning a memorable night out."
 keywords:
 - anniversary restaurants kansas city
 - kansas-city-mo

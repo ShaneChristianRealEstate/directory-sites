@@ -1,7 +1,7 @@
 ---
 city: San Diego CA
 date: '2026-06-05'
-description: romantic weekend san diego
+description: "A two-day romantic San Diego itinerary covering Little Italy dinners, coastal sunsets, walkable neighborhoods, and wine bars, with a plan for each day."
 keywords:
 - romantic weekend san diego
 - san-diego-ca

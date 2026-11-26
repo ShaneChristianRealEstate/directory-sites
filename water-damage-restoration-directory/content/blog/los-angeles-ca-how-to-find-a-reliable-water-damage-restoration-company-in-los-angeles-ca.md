@@ -1,7 +1,7 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: water damage restoration Los Angeles CA
+description: "Learn how to vet water damage restoration companies in Los Angeles, what proper drying and mold cleanup involve, and which red flags to avoid."
 keywords:
 - water damage restoration Los Angeles CA
 - los-angeles-ca

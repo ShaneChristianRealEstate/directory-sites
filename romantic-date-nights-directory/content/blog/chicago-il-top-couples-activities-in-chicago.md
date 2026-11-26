@@ -1,7 +1,7 @@
 ---
 city: Chicago IL
 date: '2026-06-04'
-description: things to do for couples chicago
+description: "Discover the best things to do for couples in Chicago, from lakefront strolls and cozy wine bars to romantic date ideas for any occasion."
 keywords:
 - things to do for couples chicago
 - chicago-il

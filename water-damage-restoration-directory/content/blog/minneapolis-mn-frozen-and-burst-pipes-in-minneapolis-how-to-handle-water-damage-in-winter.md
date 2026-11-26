@@ -1,7 +1,7 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: burst pipe water damage Minneapolis MN
+description: "Learn how to prevent frozen pipes, what to do in the first minutes of a burst pipe, and how to handle cleanup for winter water damage in Minneapolis."
 keywords:
 - burst pipe water damage Minneapolis MN
 - minneapolis-mn

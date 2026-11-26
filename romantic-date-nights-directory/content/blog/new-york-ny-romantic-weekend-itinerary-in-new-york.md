@@ -1,7 +1,7 @@
 ---
 city: New York NY
 date: '2026-06-05'
-description: romantic weekend new york
+description: "A romantic weekend itinerary for New York City, pairing iconic skyline views and candlelit dinners with quiet neighborhood walks."
 keywords:
 - romantic weekend new york
 - new-york-ny

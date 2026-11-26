@@ -1,7 +1,7 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: water damage restoration Pittsburgh PA
+description: "Learn how to choose a reliable water damage restoration company in Pittsburgh, PA, including what to look for, what to avoid, and what to do first."
 keywords:
 - water damage restoration Pittsburgh PA
 - pittsburgh-pa

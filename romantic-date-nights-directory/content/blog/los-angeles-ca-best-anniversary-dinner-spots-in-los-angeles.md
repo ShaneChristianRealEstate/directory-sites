@@ -1,7 +1,7 @@
 ---
 city: Los Angeles CA
 date: '2026-06-05'
-description: anniversary restaurants los angeles
+description: "Browse the best anniversary dinner spots in Los Angeles, from oceanfront terraces to hilltop views, with tips for choosing the right romantic restaurant."
 keywords:
 - anniversary restaurants los angeles
 - los-angeles-ca

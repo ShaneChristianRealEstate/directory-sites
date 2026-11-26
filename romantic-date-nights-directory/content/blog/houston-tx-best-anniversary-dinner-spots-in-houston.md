@@ -1,7 +1,7 @@
 ---
 city: Houston TX
 date: '2026-06-05'
-description: anniversary restaurants houston
+description: "Explore Houston's best anniversary dinner spots, from bayou-view fine dining in Uptown to cozy Montrose wine bars, plus tips for a memorable night."
 keywords:
 - anniversary restaurants houston
 - houston-tx

@@ -1,7 +1,7 @@
 ---
 city: Chicago IL
 date: '2026-06-03'
-description: water damage restoration Chicago IL
+description: "This guide explains which credentials matter, what to ask, and how to compare Chicago water damage restoration companies so you can decide quickly."
 keywords:
 - water damage restoration Chicago IL
 - chicago-il

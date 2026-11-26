@@ -1,7 +1,7 @@
 ---
 city: Kansas City MO
 date: '2026-06-05'
-description: professional water damage cleanup Kansas City MO
+description: "Learn how to gauge water damage in Kansas City, MO, decide whether DIY cleanup is safe, and know when to hire a professional restoration service."
 keywords:
 - professional water damage cleanup Kansas City MO
 - kansas-city-mo

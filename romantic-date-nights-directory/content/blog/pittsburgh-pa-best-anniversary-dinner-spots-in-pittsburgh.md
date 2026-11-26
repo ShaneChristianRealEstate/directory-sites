@@ -1,7 +1,8 @@
 ---
 city: Pittsburgh PA
 date: '2026-06-05'
-description: anniversary restaurants pittsburgh
+description: "Neighborhood-by-neighborhood picks for romantic anniversary dinners in Pittsburgh, plus reservation tips to help you book the right table."
+lastmod: '2026-11-26'
 keywords:
 - anniversary restaurants pittsburgh
 - pittsburgh-pa
@@ -24,18 +25,6 @@ Downtown Pittsburgh's Cultural District is where the city dresses up. After a pe
 **The Commoner** inside Hotel Monaco is a standout choice for anniversary dinners seeking polished sophistication without stiffness. Dark wood paneling, low lighting, and a menu that leans into elevated American fare — think dry-aged steaks, butter-poached seafood, and a wine list deep enough to reward exploration. Request a corner booth when you book, and arrive early enough to linger over cocktails at the bar.
 
 **Tip:** The Cultural District fills up on show nights. Book at least two weeks in advance for a Saturday, and mention it's an anniversary when you call — many restaurants in this area are happy to arrange a small surprise for special occasions.
-
----
-
-## Intimate Neighborhood Dining in Shadyside and East Liberty
-
-For couples who prefer atmosphere over grandeur, Pittsburgh's East End delivers some of the city's most genuinely romantic dining rooms. Shadyside's tree-lined streets and East Liberty's revitalized blocks are home to restaurants with real personality.
-
-**Legume** in Shadyside is the kind of place serious food lovers dream about. Chef Trevett Hooper's farm-to-table philosophy produces a constantly rotating menu that feels both rooted and inventive — seasonal vegetables treated with the same reverence as a perfectly seared duck breast. The dining room is intimate and quiet enough for real conversation, which is exactly what an anniversary deserves.
-
-A short drive away in East Liberty, **Spoon** has long been a favorite among locals celebrating milestone evenings. The contemporary American menu changes with the seasons, the service is warm without being intrusive, and the room carries just enough buzz to feel like an occasion without overwhelming the moment.
-
-**Tip:** Both restaurants are small. Call rather than booking online when you can — it gives you the chance to explain the occasion and ask about seating preferences.
 
 ---
 

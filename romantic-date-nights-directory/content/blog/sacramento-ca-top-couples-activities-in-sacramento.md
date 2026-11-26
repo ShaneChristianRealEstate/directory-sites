@@ -1,7 +1,7 @@
 ---
 city: Sacramento CA
 date: '2026-06-05'
-description: things to do for couples sacramento
+description: "Discover romantic things to do in Sacramento, from Gold Rush era streets and farm fresh dining to nearby vineyard trails for couples."
 keywords:
 - things to do for couples sacramento
 - sacramento-ca

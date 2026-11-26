@@ -1,7 +1,7 @@
 ---
 city: Seattle WA
 date: '2026-06-03'
-description: rain water damage repair Seattle
+description: "Learn how Seattle's frequent rain and damp climate lead to roof leaks, crawl space moisture, and flooding, plus warning signs to watch for at home."
 keywords:
 - rain water damage repair Seattle
 - seattle-wa

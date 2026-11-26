@@ -1,7 +1,7 @@
 ---
 city: Nashville TN
 date: '2026-06-03'
-description: flood damage repair Nashville TN
+description: "Learn Nashville's key flood risks, including creek flash flooding and sump pump failure, plus practical steps to protect your home from water damage."
 keywords:
 - flood damage repair Nashville TN
 - nashville-tn

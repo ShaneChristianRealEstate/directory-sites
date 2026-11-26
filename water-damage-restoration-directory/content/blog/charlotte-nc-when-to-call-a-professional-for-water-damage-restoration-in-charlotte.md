@@ -1,7 +1,7 @@
 ---
 city: Charlotte NC
 date: '2026-06-03'
-description: emergency water removal Charlotte NC
+description: "Learn the warning signs that mean water damage needs a professional in Charlotte, NC, and what you can handle yourself before help arrives."
 keywords:
 - emergency water removal Charlotte NC
 - charlotte-nc

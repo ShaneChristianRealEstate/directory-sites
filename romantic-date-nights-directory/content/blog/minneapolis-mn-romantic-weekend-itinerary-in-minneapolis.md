@@ -1,7 +1,7 @@
 ---
 city: Minneapolis MN
 date: '2026-06-05'
-description: romantic weekend minneapolis
+description: "Plan a romantic weekend in Minneapolis with a day-by-day itinerary covering arts, lakeside walks, dinner spots, and neighborhoods made for two."
 keywords:
 - romantic weekend minneapolis
 - minneapolis-mn
