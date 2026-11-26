@@ -26,6 +26,8 @@
   {{ with .Site.Params.adsensePublisherId }}
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
   {{ end }}
+  {{ $keep := hugo.Data.keep_indexed.paths | default slice }}
+  {{ if and .Params.businessName (not (in $keep .RelPermalink)) }}<meta name="robots" content="noindex, follow">{{ end }}
 </head>
 <body>
   <header class="site-header">

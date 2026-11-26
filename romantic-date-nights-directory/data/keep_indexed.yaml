@@ -1,0 +1,16 @@
+# Business/venue pages that have received visits (GA4, since 2026-05-01). All other business pages are noindex.
+paths:
+  - /cities/chicago-il/ambiance/
+  - /cities/chicago-il/axis/
+  - /cities/chicago-il/boka/
+  - /cities/chicago-il/chicago-botanic-garden/
+  - /cities/chicago-il/museum-of-illusions-chicago/
+  - /cities/los-angeles-ca/the-garland/
+  - /cities/nashville-tn/harper-s/
+  - /cities/nashville-tn/the-russell/
+  - /cities/new-orleans-la/chemin-la-mer/
+  - /cities/new-york-ny/the-terrace-and-outdoor-gardens-at-the-times-square-edition/
+  - /cities/new-york-ny/top-of-the-rock/
+  - /cities/sacramento-ca/roseville-golfland-sunsplash/
+  - /cities/sacramento-ca/scott-s-seafood-on-the-river/
+  - /cities/san-diego-ca/island-prime/
